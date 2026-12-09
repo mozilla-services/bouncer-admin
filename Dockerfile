@@ -1,4 +1,4 @@
-FROM python:3.14
+FROM python:3.15
 
 RUN groupadd --gid 10001 app && \
     useradd -g app --uid 10001 --shell /usr/sbin/nologin --create-home --home-dir /app app

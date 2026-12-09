@@ -5,8 +5,8 @@ The admin interface for https://github.com/mozilla-services/go-bouncer/.
 ## Requirements
 |         |            |
 | ------------- |:-------------:|
- | docker | 18.09.2 |
-| Python | 3.14    |
+| docker | 18.09.2 |
+| Python | 3.15    |
 | mysql  | 8.4     |
 ---
 
